@@ -10,7 +10,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "expo": "^53.0.20",
+    "expo": "^58.1.4",
     "expo-crypto": "^14.1.5",
     "expo-document-picker": "^13.1.6",
     "expo-file-system": "^18.1.11",
@@ -18,7 +18,7 @@
     "expo-sharing": "^13.1.5",
     "expo-status-bar": "~2.2.3",
     "react": "19.0.0",
-    "react-native": "0.79.5",
+    "react-native": "0.89.1",
     "react-native-encrypted-storage": "^4.0.3",
     "react-native-modal": "^13.0.1",
     "react-native-swipe-list-view": "^3.2.9",
@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.20.0",
-    "eslint": "^8.57.0",
+    "eslint": "^10.17.0",
     "eslint-config-expo": "~9.2.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.1.3",
